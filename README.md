@@ -137,17 +137,19 @@ Enterprise dashboard for hospital KPI visualization and operational management.
 
 ---
 
-## 🏠 Apartment Rentals Website - Santa Rosa de Calamuchita
-**Angular 19 (SSR) + Tailwind CSS + Spring Boot + PostgreSQL**
+## 🏠 Tourism Website - Santa Rosa de Calamuchita
+**Astro + React + Tailwind CSS**
 
 *Private code.*
 
-Tourism website for apartment rentals, with server-side rendering for SEO.
+Modern and SEO-optimized tourism website focused on performance and user experience.
 
 ### Highlights
-- Server-side rendering with Angular SSR
-- Responsive UI with Tailwind CSS
-- Spring Boot REST backend with PostgreSQL
+- SEO-first architecture
+- Responsive UI/UX
+- Google Maps integration
+- WhatsApp integration
+- Optimized performance and accessibility
 
 ---
 
