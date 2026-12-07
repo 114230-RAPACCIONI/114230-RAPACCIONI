@@ -103,8 +103,10 @@ public class TomasRapaccioni implements FullStackDeveloper {
 
 # 💼 Featured Projects
 
-## 🤖 AI Bot Platform *(In Progress)*
+## 🤖 Botly — AI Bot Platform *(In Progress)*
 **Spring Boot + Angular + OpenAI + PostgreSQL**
+
+[Backend](https://github.com/114230-RAPACCIONI/plataforma-de-bots) · [Dashboard](https://github.com/114230-RAPACCIONI/bot-platform-dashboard)
 
 Modular AI bot platform focused on business automation and conversational workflows.
 
@@ -122,6 +124,8 @@ Modular AI bot platform focused on business automation and conversational workfl
 ## 🏥 Hospital Indicators Management System
 **Angular 19 + ASP.NET Core + PostgreSQL**
 
+*Private code (UTN-FRC thesis project).*
+
 Enterprise dashboard for hospital KPI visualization and operational management.
 
 ### Highlights
@@ -133,22 +137,24 @@ Enterprise dashboard for hospital KPI visualization and operational management.
 
 ---
 
-## 🏠 Tourism Website - Santa Rosa de Calamuchita
-**Astro + React + Tailwind CSS**
+## 🏠 Apartment Rentals Website - Santa Rosa de Calamuchita
+**Angular 19 (SSR) + Tailwind CSS + Spring Boot + PostgreSQL**
 
-Modern and SEO-optimized tourism website focused on performance and user experience.
+*Private code.*
+
+Tourism website for apartment rentals, with server-side rendering for SEO.
 
 ### Highlights
-- SEO-first architecture
-- Responsive UI/UX
-- Google Maps integration
-- WhatsApp integration
-- Optimized performance and accessibility
+- Server-side rendering with Angular SSR
+- Responsive UI with Tailwind CSS
+- Spring Boot REST backend with PostgreSQL
 
 ---
 
 ## 🏆 Olympic Games API - Paris 2024
 **Java + Spring Boot**
+
+[Repository](https://github.com/114230-RAPACCIONI/JJOO-2024)
 
 RESTful API for sports, events and competition management.
 
@@ -163,6 +169,8 @@ RESTful API for sports, events and competition management.
 
 ## 🏉 Rugby World Cup API
 **Java 17 + Spring Boot**
+
+[Repository](https://github.com/114230-RAPACCIONI/RugbyWorldCup-2023)
 
 Backend application for team standings, scoring and tournament analytics.
 
