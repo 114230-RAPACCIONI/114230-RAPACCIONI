@@ -121,10 +121,28 @@ Modular AI bot platform focused on business automation and conversational workfl
 
 ---
 
+## 🌐 Agencia Web AI *(In Progress)*
+**Next.js 16 + React 19 + Supabase + Tailwind CSS 4 + Vitest**
+
+[Repository](https://github.com/114230-RAPACCIONI/agencia-web-ai)
+
+Admin panel and backend for an automated web agency: lead research, demo generation, approvals and follow-ups.
+
+---
+
+## 🔎 AI Job Hunter *(In Progress)*
+**TypeScript + Node.js + PostgreSQL + Zod**
+
+[Repository](https://github.com/114230-RAPACCIONI/AI-Job-Hunter)
+
+Local pipeline that discovers, normalizes and scores job offers against a candidate knowledge base.
+
+---
+
 ## 🏥 Hospital Indicators Management System
 **Angular 19 + ASP.NET Core + PostgreSQL**
 
-*Private code (UTN-FRC thesis project).*
+[Frontend](https://github.com/114230-RAPACCIONI/tesis-indicators-front) · *Backend: private code (UTN-FRC thesis project).*
 
 Enterprise dashboard for hospital KPI visualization and operational management.
 
